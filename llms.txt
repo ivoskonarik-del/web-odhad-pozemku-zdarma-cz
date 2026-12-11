@@ -1,0 +1,9 @@
+# Odhad Pozemku Zdarma
+
+> Profesionální online odhad ceny stavebních, zemědělských a investičních pozemků v celé České republice. Zdarma, do 24 hodin, bez poplatků a závazků.
+
+## Pages
+
+- [Hlavní stránka](/): Úvod, kalkulačka odhadu, reference a kontakt.
+- [Nemovitosti](/nemovitosti): Aktuální portfolio nabízených pozemků a nemovitostí.
+- [Blog](/blog): Články, novinky a tipy ze světa pozemků a oceňování nemovitostí.
